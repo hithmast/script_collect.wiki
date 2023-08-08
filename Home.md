@@ -97,4 +97,4 @@ Th3 Collect0r is the result of collaborative efforts by Mohamed Ashraf and Ali E
 
 **Disclaimer:** Always use Th3 Collect0r responsibly and in compliance with applicable laws and regulations. The authors of Th3 Collect0r are not liable for any misuse or damage resulting from the tool's usage. Prior authorization is essential before conducting security scans on any target.
 
-For more information and updates, visit the official repository: [https://github.com/hithmast/script_collect](https://github.com/ElcapitanoO7x/script_collect)
+For more information and updates, visit the official repository: [https://github.com/hithmast/script_collect](https://github.com/hithmast/script_collect)
