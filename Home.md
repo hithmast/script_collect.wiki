@@ -36,11 +36,11 @@ To utilize Th3 Collect0r effectively, follow the instructions below:
 - `-f FILE_PATH`: Specifies the path to the file containing a list of domains to be scanned.
 - `-p PARALLEL`: Sets the number of parallel processes to execute using GNU Parallel. Default: 4.
 - `-nf FLAGS`: Provides the ability to apply custom Nuclei flags for all scans.
-- `-t1 TEMPLATE`: Specifies the custom Nuclei template for the first scan. Default: `/fuzzing-templates/lfi`.
-- `-t2 TEMPLATE`: Specifies the custom Nuclei template for the second scan. Default: `/fuzzing-templates/xss/reflected-xss.yaml`.
-- `-t3 TEMPLATE`: Specifies the custom Nuclei template for the third scan. Default: `/fuzzing-templates/sqli/error-based.yaml`.
-- `-t4 TEMPLATE`: Specifies the custom Nuclei template for the fourth scan. Default: `/fuzzing-templates/redirect`.
-- `-t5 TEMPLATE`: Specifies the custom Nuclei template for the fifth scan. Default: `/fuzzing-templates/ssrf`.
+- `-t TEMPLATE`: Specifies the custom Nuclei template for the first scan. Default: `/fuzzing-templates/lfi`.
+- `-t TEMPLATE`: Specifies the custom Nuclei template for the second scan. Default: `/fuzzing-templates/xss/reflected-xss.yaml`.
+- `-t TEMPLATE`: Specifies the custom Nuclei template for the third scan. Default: `/fuzzing-templates/sqli/error-based.yaml`.
+- `-t TEMPLATE`: Specifies the custom Nuclei template for the fourth scan. Default: `/fuzzing-templates/redirect`.
+- `-t TEMPLATE`: Specifies the custom Nuclei template for the fifth scan. Default: `/fuzzing-templates/ssrf`.
 - `-tp TEMPLATES_PATH`: Specifies the path to the directory containing custom Nuclei templates. Default: `/fuzzing-templates/`.
 - `-h`, `--help`: Displays detailed usage information, including available options and their descriptions.
 
